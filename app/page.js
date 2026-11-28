@@ -358,8 +358,8 @@ export default function Home() {
           </div>
           <textarea
             value={text}
-            onChange={(e) => setText(e.target.value.slice(0, MAX_INPUT))}
-            maxLength={MAX_INPUT}
+            onChange={(e) => setText(e.target.value)}
+            // maxLength dimatiin biar bisa ketahuan kalau kepanjangan
             placeholder="Paste a statement, news excerpt, caption, or argument here..."
             style={styles.textarea}
           />
